@@ -38,6 +38,8 @@ async function call(path, { method = 'GET', body, signal } = {}) {
     });
   } catch (e) {
     if (e && e.name === 'AbortError') throw new ApiError('cancelled', 0);
+    // A blocked CORS request looks the same as being offline, so say where to look.
+    console.error(`Could not reach ${API_URL}${path}. If the backend is up, add ${location.origin} to the backend's ALLOWED_ORIGINS (or set ALLOW_VERCEL_PREVIEWS) and redeploy the backend.`, e);
     throw new ApiError('network', 0);
   }
   let json = null;
