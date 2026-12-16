@@ -246,7 +246,7 @@ details.card ul{margin:8px 0 0;padding-inline-start:20px;display:flex;flex-direc
 body.onb #nav,body.auth #nav{display:none}
 body.onb main,body.auth main{padding-bottom:40px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (min-width:700px){#hd{padding-inline:max(20px,calc(50vw - 300px))}main{padding-inline:max(20px,calc(50vw - 300px))}}
+@media (min-width:700px){#hd{padding-inline:max(20px,calc(50vw - 300px))}}
 @media (max-width:360px){.scale .c{width:52px;height:52px}.rscale .c{width:46px;height:46px}}
 @media (prefers-reduced-motion:no-preference){.adv,.tile,.hero{animation:in .3s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 
