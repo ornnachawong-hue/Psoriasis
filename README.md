@@ -58,7 +58,7 @@ console.anthropic.com → API Keys → Create key. Add credit or a payment metho
 ### 3. Vercel: backend project
 
 1. Vercel → **Add New → Project** → import this GitHub repo.
-2. **Root Directory:** `backend`. Framework Preset: **Other**. Leave the build settings empty.
+2. **Root Directory:** `backend`. Framework Preset: **Other**. Leave the build settings empty. (`backend/vercel.json` forces these settings anyway, so a project that was created with the Vite preset by mistake still builds.)
 3. **Environment Variables** (see `backend/.env.example`):
 
    | Name | Value |

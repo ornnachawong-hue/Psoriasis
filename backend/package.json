@@ -2,7 +2,7 @@
   "name": "psoriasis-tracker-backend",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": { "node": "22.x" },
   "scripts": {
     "dev": "vercel dev",
     "check": "node --check api/state.js && node --check api/analyze-meal.js && node --check api/health.js"
